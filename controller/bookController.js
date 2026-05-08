@@ -1,0 +1,16 @@
+const books = require('../models/bookModel');
+
+
+//add book
+exports.addBookController = async (req,res)=>{
+    console.log("Inside addBookController");
+    //get book details from req body
+    console.log(req.body);
+    
+    //const {title,author,pages,price,discountPrice,imageURL,abstract,language,publisher,isbn,category,uploadImages} = req.body
+    //console.log(title,author,pages,price,discountPrice,imageURL,abstract,language,publisher,isbn,category,uploadImages,sellerMail);
+    
+    res.status(200).json("add book request recieved")
+}
+
+//update book status - admin : login user
